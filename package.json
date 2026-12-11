@@ -1,0 +1,14 @@
+{
+  "name": "voxelcraft-3d",
+  "version": "1.0.0",
+  "description": "Professional 3D Voxel Sandbox Game for Android",
+  "main": "www/index.html",
+  "scripts": {
+    "build": "echo 'Static build ready'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "appId": "com.yaseen.voxelcraft3d",
+  "appName": "VoxelCraft 3D",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#87CEEB"
+  }
+}
